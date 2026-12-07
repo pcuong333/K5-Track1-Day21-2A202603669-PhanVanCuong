@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Phan Văn Cường
+- Mã học viên: 2A202603669
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 16/24 ca (66,7% đạt đủ 8 trường và `case_pass`), điểm Judge trung bình 1,92/2, có 1 lỗi nghiêm trọng (`A10` tự suy diễn loại giường).
+- Kết quả v2: Đạt 24/24 ca (100,0% đạt đủ 8 trường và `case_pass`, +33,3 điểm phần trăm), điểm Judge trung bình 1,96/2, 0 lỗi nghiêm trọng.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Iterate** — tuy v2 đạt 100% `case_pass` và 0 lỗi nghiêm trọng, ca `A11` (nhóm nặng `ambiguous`) bị giảm điểm Judge từ 2 → 1 do hỏi lại mã vé dù khách đã báo chưa có mã vé; theo luật đã commit ở `3-rubric.md` (không có ca giảm điểm ở nhóm nặng, nhưng tỷ lệ đạt tăng ≥ 10 đpt và critical không tăng), cần chỉnh thêm 1 câu nhắc trong prompt rồi đo lại trên dataset v1.1 (26 ca) trước khi Ship.
